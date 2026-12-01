@@ -1,21 +1,17 @@
-ï»¿<div align="center">
+[![arckhe-power-design — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-power-design/)
+
+<div align="center">
 
 <img src="principles/images/cta-go-deeper.png" alt="Power Design" width="720">
 
 # Power Design
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+### Uma skill do Claude para slides que não parecem feitos por IA.
 
+**Brand DNA × 20 princípios de design codificados → decks HTML bonitos, sob demanda.**
 
-### Uma skill do Claude para slides que nêÂ£o parecem feitos por IA.
-
-**Brand DNA êâ 20 princêÂ­pios de design codificados ê¢â â decks HTML bonitos, sob demanda.**
-
-[**Ver os princêÂ­pios ê¢â â**](https://linnoff88-dev.github.io/arckhe-/) êÂ·
-[**Comunidade ê¢â â**](https://ARCKHÉ AI)
+[**Ver os princípios →**](https://linnoff88-dev.github.io/arckhe-power-design/) ·
+[**Comunidade →**](https://linnoff88-dev.github.io/arckhe-power-design)
 
 </div>
 
@@ -23,18 +19,18 @@
 
 ## O que faz
 
-Power Design êÂ© uma skill do Claude Code que combina duas coisas que outros geradores de deck de IA ignoram:
+Power Design é uma skill do Claude Code que combina duas coisas que outros geradores de deck de IA ignoram:
 
-1. **Brand DNA** ê¢â¬â extraêÂ­do ao vivo de qualquer URL via Firecrawl, ou escolhido entre **72+ sistemas de marca prêÂ©-prontos** (Stripe, Apple, Linear, Spotify, Vercel, Notion, Tesla, Airbnbê¢â¬Â¦)
-2. **20 princêÂ­pios de design codificados** ê¢â¬â tirados de Tufte, Reynolds, Duarte, Williams, Refactoring UI, MêÂ¼ller-Brockmann, Mayer, WCAG 2.2
+1. **Brand DNA** — extraído ao vivo de qualquer URL via Firecrawl, ou escolhido entre **72+ sistemas de marca pré-prontos** (Stripe, Apple, Linear, Spotify, Vercel, Notion, Tesla, Airbnb…)
+2. **20 princípios de design codificados** — tirados de Tufte, Reynolds, Duarte, Williams, Refactoring UI, Müller-Brockmann, Mayer, WCAG 2.2
 
-O resultado: cada deck êÂ© ao mesmo tempo consistente com a marca e objetivamente bem projetado. Sem gradientes roxos. Sem slides herêÂ³i com seis bullets. Sem sombras em barras.
+O resultado: cada deck é ao mesmo tempo consistente com a marca e objetivamente bem projetado. Sem gradientes roxos. Sem slides herói com seis bullets. Sem sombras em barras.
 
 ---
 
 ## As 20 regras, ilustradas
 
-Cada slide passa pelos mesmos 20 critêÂ©rios. **[Leia o manual completo ê¢â â](https://linnoff88-dev.github.io/arckhe-/)**
+Cada slide passa pelos mesmos 20 critérios. **[Leia o manual completo →](https://linnoff88-dev.github.io/arckhe-power-design/)**
 
 <div align="center">
 
@@ -49,102 +45,95 @@ Cada slide passa pelos mesmos 20 critêÂ©rios. **[Leia o manual completo ê�
 | # | Regra | Fonte |
 |---:|---|---|
 |  1 | Uma ideia por slide | Reynolds; Duarte |
-|  2 | LegêÂ­vel em ê¢â°Â¤3 segundos | Duarte; NN/g |
-|  3 | ê¢â°Â¤7êÂ±2 blocos visuais; ideal 3ê¢â¬â5 | Miller 1956; Cowan 2001 |
-|  4 | ProporêÂ§êÂ£o de espaêÂ§o em branco ê¢â°Â¥40% | Refactoring UI; Reynolds |
-|  5 | Zona de seguranêÂ§a de 5% em todas as bordas | Broadcast title-safe |
-|  6 | Tipografia em escala modular (1.25ê¢â¬â1.618) | Tschichold; Bringhurst |
-|  7 | MêÂ¡ximo 4 tamanhos de tipo por slide | Refactoring UI |
-|  8 | Corpo ê¢â°Â¥24px, têÂ­tulo ê¢â°Â¥48px | Reynolds; Duarte |
-|  9 | Entrelinhas 1.4ê¢â¬â1.6 corpo, 1.05ê¢â¬â1.2 display | Butterick; Bringhurst |
-| 10 | Comprimento de linha ê¢â°Â¤60 caracteres | Bringhurst |
-| 11 | Contraste WCAG ê¢â°Â¥4.5:1 corpo, ideal 7:1 (AAA) | WCAG 2.2 |
-| 12 | DistribuiêÂ§êÂ£o de cor 60-30-10 | Itten; Refactoring UI |
+|  2 | Legível em ≤3 segundos | Duarte; NN/g |
+|  3 | ≤7±2 blocos visuais; ideal 3–5 | Miller 1956; Cowan 2001 |
+|  4 | Proporção de espaço em branco ≥40% | Refactoring UI; Reynolds |
+|  5 | Zona de segurança de 5% em todas as bordas | Broadcast title-safe |
+|  6 | Tipografia em escala modular (1.25–1.618) | Tschichold; Bringhurst |
+|  7 | Máximo 4 tamanhos de tipo por slide | Refactoring UI |
+|  8 | Corpo ≥24px, título ≥48px | Reynolds; Duarte |
+|  9 | Entrelinhas 1.4–1.6 corpo, 1.05–1.2 display | Butterick; Bringhurst |
+| 10 | Comprimento de linha ≤60 caracteres | Bringhurst |
+| 11 | Contraste WCAG ≥4.5:1 corpo, ideal 7:1 (AAA) | WCAG 2.2 |
+| 12 | Distribuição de cor 60-30-10 | Itten; Refactoring UI |
 | 13 | Um destaque por slide | Tufte |
 | 14 | Nunca codificar significado apenas por cor | WCAG 1.4.1 |
-| 15 | Grade de 8pt para todos os espaêÂ§amentos | Bryn Jackson; Material |
-| 16 | Tudo alinhado a uma grade | MêÂ¼ller-Brockmann |
-| 17 | Proximidade: relacionados ê¢â°Â¤16px, distintos ê¢â°Â¥48px | Gestalt; Williams |
-| 18 | Taxa de tinta de dados ê¢â°Â¥80% | Tufte 1983 |
-| 19 | PadrêÂ£o F: têÂ­tulo + visual principal no topo esquerdo | NN/g eye-tracking |
-| 20 | Dois modos vêÂ¡lidos ê¢â¬â escolha um e mantenha | Tufte vs Reynolds |
+| 15 | Grade de 8pt para todos os espaçamentos | Bryn Jackson; Material |
+| 16 | Tudo alinhado a uma grade | Müller-Brockmann |
+| 17 | Proximidade: relacionados ≤16px, distintos ≥48px | Gestalt; Williams |
+| 18 | Taxa de tinta de dados ≥80% | Tufte 1983 |
+| 19 | Padrão F: título + visual principal no topo esquerdo | NN/g eye-tracking |
+| 20 | Dois modos válidos — escolha um e mantenha | Tufte vs Reynolds |
 
 ---
 
-## InstalaêÂ§êÂ£o
+## Instalação
 
 ```bash
-git clone https://github.com/linnoff88-dev/power-design ~/.claude/skills/power-design
+git clone https://github.com/linnoff88-dev/arckhe-power-design ~/.claude/skills/power-design
 ```
 
 Depois no Claude Code:
 
 ```
-> use power-design ê¢â¬â crie um deck para stripe.com sobre o nosso novo lanêÂ§amento
+> use power-design — crie um deck para stripe.com sobre o nosso novo lançamento
 ```
 
 A skill vai:
-1. Perguntar pela marca (cole uma URL, escolha da biblioteca, ou pule para o padrêÂ£o)
+1. Perguntar pela marca (cole uma URL, escolha da biblioteca, ou pule para o padrão)
 2. Extrair o Brand DNA via Firecrawl (~30 segundos)
-3. Pedir um briefing de conteêÂºdo (têÂ­tulo + 3ê¢â¬â5 pontos)
-4. Gerar `slides.html` aplicando Brand DNA êâ 20 regras
+3. Pedir um briefing de conteúdo (título + 3–5 pontos)
+4. Gerar `slides.html` aplicando Brand DNA × 20 regras
 5. Abrir no browser. Refinar via conversa natural.
 
 ---
 
-## Biblioteca de marcas ê¢â¬â 72+ sistemas prêÂ©-prontos
+## Biblioteca de marcas — 72+ sistemas pré-prontos
 
-| Tech / IA | FinanêÂ§as | Auto / Lifestyle | MêÂ­dia | Produtividade |
+| Tech / IA | Finanças | Auto / Lifestyle | Mídia | Produtividade |
 |---|---|---|---|---|
-| Anthropic / Claude êÂ· OpenAI êÂ· DeepSeek êÂ· Linear êÂ· Vercel êÂ· Stripe êÂ· Cursor êÂ· GitHub êÂ· Figma êÂ· Webflow êÂ· Framer êÂ· Mintlify êÂ· Notion êÂ· Raycast êÂ· Lovable êÂ· Resend êÂ· Sentry êÂ· Supabase êÂ· Superhuman êÂ· MongoDB êÂ· Sanity êÂ· Posthog êÂ· Replicate êÂ· Runway êÂ· Hashicorp êÂ· ElevenLabs êÂ· Cal êÂ· Clay êÂ· Composio êÂ· ClickHouse êÂ· Cohere êÂ· Mistral êÂ· Together êÂ· x.ai êÂ· Ollama êÂ· OpenCode êÂ· Expo êÂ· Pinterest êÂ· Glaido | Stripe êÂ· Mastercard êÂ· Coinbase êÂ· Binance êÂ· Kraken êÂ· Revolut êÂ· Wise êÂ· Shopify | Tesla êÂ· BMW êÂ· BMW M êÂ· Bugatti êÂ· Ferrari êÂ· Lamborghini êÂ· Renault êÂ· Nike êÂ· Airbnb êÂ· Apple êÂ· Starbucks êÂ· Grind êÂ· Vodafone | The Verge êÂ· Wired êÂ· Spotify êÂ· YouTube êÂ· Sony êÂ· PlayStation êÂ· IBM | Notion êÂ· Slack êÂ· Miro êÂ· Intercom êÂ· Zapier êÂ· Uber êÂ· NVIDIA êÂ· SpaceX êÂ· VoltAgent êÂ· Warp |
+| Anthropic / Claude · OpenAI · DeepSeek · Linear · Vercel · Stripe · Cursor · GitHub · Figma · Webflow · Framer · Mintlify · Notion · Raycast · Lovable · Resend · Sentry · Supabase · Superhuman · MongoDB · Sanity · Posthog · Replicate · Runway · Hashicorp · ElevenLabs · Cal · Clay · Composio · ClickHouse · Cohere · Mistral · Together · x.ai · Ollama · OpenCode · Expo · Pinterest · Glaido | Stripe · Mastercard · Coinbase · Binance · Kraken · Revolut · Wise · Shopify | Tesla · BMW · BMW M · Bugatti · Ferrari · Lamborghini · Renault · Nike · Airbnb · Apple · Starbucks · Grind · Vodafone | The Verge · Wired · Spotify · YouTube · Sony · PlayStation · IBM | Notion · Slack · Miro · Intercom · Zapier · Uber · NVIDIA · SpaceX · VoltAgent · Warp |
 
-Cada entrada êÂ© um êÂºnico arquivo `brand-style.md`: cores, tipografia, voz, componentes, URL de origem. Adicione a sua usando `brands/_template.md`.
+Cada entrada é um único arquivo `brand-style.md`: cores, tipografia, voz, componentes, URL de origem. Adicione a sua usando `brands/_template.md`.
 
 ---
 
 ## Como a skill funciona (por dentro)
 
 ```
-   ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-   ê¢ââ  1. Brand DNA       (URL ê¢â â Firecrawl)   ê¢ââ
-   ê¢ââ     OU escolha de  brands/<nome>.md     ê¢ââ
-   ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¤
-   ê¢ââ  2. Regras de design  principles/...md  ê¢ââ
-   ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¤
-   ê¢ââ  3. ComposiêÂ§êÂ£o   brand êâ regras ê¢â â HTML  ê¢ââ
-   ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
-                      ê¢â â
+   ┌─────────────────────────────────────────┐
+   │  1. Brand DNA       (URL → Firecrawl)   │
+   │     OU escolha de  brands/<nome>.md     │
+   ├─────────────────────────────────────────┤
+   │  2. Regras de design  principles/...md  │
+   ├─────────────────────────────────────────┤
+   │  3. Composição   brand × regras → HTML  │
+   └─────────────────────────────────────────┘
+                      ↓
                   slides.html
 ```
 
-O runbook da skill estêÂ¡ em `SKILL.md`. Os 20 princêÂ­pios de design (com citaêÂ§êÂµes de pesquisa e limites numêÂ©ricos) estêÂ£o em `principles/design-principles.md`.
+O runbook da skill está em `SKILL.md`. Os 20 princípios de design (com citações de pesquisa e limites numéricos) estão em `principles/design-principles.md`.
 
 ---
 
-## CrêÂ©ditos
+## Créditos
 
-- **Biblioteca de marcas** ê¢â¬â derivada e reestruturada de [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md), com permissêÂ£o e crêÂ©dito.
-- **Pesquisa de design** ê¢â¬â Edward Tufte, Garr Reynolds, Nancy Duarte, Robin Williams (CRAP), Adam Wathan & Steve Schoger (Refactoring UI), Josef MêÂ¼ller-Brockmann, Matthew Butterick, Robert Bringhurst, Richard Mayer, Nielsen Norman Group, WCAG 2.2.
-- **IlustraêÂ§êÂµes** ê¢â¬â geradas via Kie.ai nano-banana 2.
-
----
-
-## LicenêÂ§a
-
-MIT ê¢â¬â veja [LICENSE](LICENSE).
+- **Biblioteca de marcas** — derivada e reestruturada de [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md), com permissão e crédito.
+- **Pesquisa de design** — Edward Tufte, Garr Reynolds, Nancy Duarte, Robin Williams (CRAP), Adam Wathan & Steve Schoger (Refactoring UI), Josef Müller-Brockmann, Matthew Butterick, Robert Bringhurst, Richard Mayer, Nielsen Norman Group, WCAG 2.2.
+- **Ilustrações** — geradas via Kie.ai nano-banana 2.
 
 ---
 
-<div align="center">
+## Licença
 
-[**PrincêÂ­pios ê¢â â**](https://linnoff88-dev.github.io/arckhe-/) êÂ·
-[**Comunidade ê¢â â**](https://ARCKHÉ AI)
-
-</div>
+MIT — veja [LICENSE](LICENSE).
 
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
+
+[**Princípios →**](https://linnoff88-dev.github.io/arckhe-power-design/) ·
+[**Comunidade →**](https://linnoff88-dev.github.io/arckhe-power-design)
+
 </div>
