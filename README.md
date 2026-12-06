@@ -11,7 +11,7 @@
 **Brand DNA × 20 princípios de design codificados → decks HTML bonitos, sob demanda.**
 
 [**Ver os princípios →**](https://linnoff88-dev.github.io/arckhe-power-design/) ·
-[**Comunidade →**](https://linnoff88-dev.github.io/arckhe-power-design)
+[**Comunidade →**](https://linnoff88-dev.github.io/arckhe-power-design/)
 
 </div>
 
@@ -134,6 +134,6 @@ MIT — veja [LICENSE](LICENSE).
 <div align="center">
 
 [**Princípios →**](https://linnoff88-dev.github.io/arckhe-power-design/) ·
-[**Comunidade →**](https://linnoff88-dev.github.io/arckhe-power-design)
+[**Comunidade →**](https://linnoff88-dev.github.io/arckhe-power-design/)
 
 </div>
